@@ -1,0 +1,126 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: Roboto;
+  min-height: 100vh;
+  background-color: aliceblue;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+header {
+  padding: 15px 0px 0px 15px;
+  background-color: rgb(213, 255, 230);
+  border-bottom: 2px solid rgb(14, 167, 14);
+  color: #00695c;
+  text-shadow: 0 0 8px rgba(27, 94, 32, 0.4);
+  display: flex;
+}
+
+.sub-judul {
+  width: 80%;
+}
+
+img {
+  width: 200px;
+  margin-right: 5%;
+}
+
+main {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.left-right-panel {
+  display: flex;
+}
+
+.left-panel, 
+.right-panel {
+  margin: 70px 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  width: 50%;
+}
+
+.bottom-panel {
+  margin: 60px 45px;
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+}
+
+.card {
+  background-color: #d6ecfc;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h4,
+h3 {
+  margin-top: 15px;
+}
+
+table {
+  margin: 15px auto;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 2px solid black;
+  padding: 9px 13px;
+  text-align: center;
+}
+
+th {
+  background-color: rgb(213, 255, 230);
+}
+
+hr {
+  margin-top: 7px;
+  border: 1px solid black;
+}
+
+#sejarah {
+  background-color: rgb(247, 188, 79);
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+#kokurikuler {
+  background-color: rgb(69, 151, 252);
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+#PP {
+  background-color: rgb(255, 53, 53);
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+#MTK {
+  background-color: rgb(223, 121, 248);
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+#agama {
+  background-color: lightgreen;
+  padding: 5px 8px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
