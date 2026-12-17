@@ -21,6 +21,7 @@ header {
   color: #00695c;
   text-shadow: 0 0 8px rgba(27, 94, 32, 0.4);
   display: flex;
+  justify-content: space-between;
 }
 
 .sub-judul {
