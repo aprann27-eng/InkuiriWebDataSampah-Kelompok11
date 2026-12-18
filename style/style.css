@@ -125,3 +125,34 @@ hr {
   display: inline-block;
 }
 
+footer {
+  background-color: rgb(213, 255, 230);
+  border-top: 1px solid rgba(0, 0, 0, 0.7);
+  padding: 7px 0;
+  text-align: center;
+}
+
+.made {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 10px 10px;
+  gap: 10px;
+}
+
+.by {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-left: 5px;
+}
+
+.by a {
+  text-decoration: none;
+  color: black;
+  width: max-content;
+}
+
+.by a:hover {
+  color: blue;
+}
+
